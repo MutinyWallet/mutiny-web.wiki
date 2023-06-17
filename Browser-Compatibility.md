@@ -4,9 +4,10 @@ Mutiny requires a modern browser that supports WebAssembly, LocalStorage, and In
 
 # Known issues include:
 
-* Firefox in private mode. [Related issue](https://bugzilla.mozilla.org/show_bug.cgi?id=781982)
+* Firefox in private mode (Or firefox forks with extra privacy settings like Focus). [Related issue](https://bugzilla.mozilla.org/show_bug.cgi?id=781982)
 * Brave with "shield" on. [Related issue](https://community.brave.com/t/brave-doesnt-allow-indexeddb-to-function/361652)
 * Tor Browser [Related issue](https://bugzilla.mozilla.org/show_bug.cgi?id=1639542)
+* Vanadium needs Javascript JIT turned off for "app.mutinywallet.com" [Related issue](https://discuss.grapheneos.org/d/4196-webassembly-on-vanadium)
 
 # Officially supported browsers (we actually test them regularly):
 
