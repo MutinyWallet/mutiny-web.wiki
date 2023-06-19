@@ -1,0 +1,1 @@
+[We're in beta now](https://github.com/MutinyWallet/mutiny-web/wiki/Mutiny-Beta-Readme), how time flies!
