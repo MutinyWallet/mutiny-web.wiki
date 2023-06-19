@@ -1,4 +1,4 @@
-Welcome to Mutiny Alpha! We're excited for you to try out our wallet, but wanted to let you know about a few rough edges so you don't get cut.
+Welcome to Mutiny Beta! We're excited for you to try out our wallet, but wanted to let you know about a few rough edges so you don't get cut.
 
 Any questions or concerns, or just want to hang out with other Mutiny users? Join our matrix: https://matrix.to/#/#mutiny-community:lightninghackers.com
 
