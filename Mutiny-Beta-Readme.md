@@ -35,8 +35,8 @@ We've initially designed Mutiny to be a "spending wallet," so please don't put m
 >
 > If you dive into the settings and find the "I know what I'm doing" button you can actually save your entire state to a file and import it into another browser. This poor man's backup is not foolproof but can be helpful if you need to switch browsers.
 
-- **No built-in restore**
-> We have the logic to restore from a seed but it's not currently implemented in the frontend, so getting back your on-chain funds will be a manual process. This should be fixed soon! In the meantime, you can recover your on chain funds from a seperate wallet like Sparrow. The derivation path for the on chain funds is `m/86'/0'/0'`
+- **No on chain UTXO management yet**
+> If some emergency happens and you need to recover your on chain funds, you can recover your on chain funds from a seperate wallet like Sparrow. The derivation path for the on chain funds is `m/86'/0'/0'`. WARNING: This should only be done if you're sweeping out and are done with the wallet. Do not simultanously manage the on chain funds in another tool while you're still using Mutiny. Especially on transactions that might be associated with opening / closing channels.
 
 - **Multiple tabs at once break things**
 >If you have Mutiny open in multiple tabs simultaneously there's a potential to break your lightning state and therefore cause channel force closures. We have plans to fix this but have not implemented yet. Be aware!
