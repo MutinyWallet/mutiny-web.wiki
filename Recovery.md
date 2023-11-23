@@ -14,3 +14,6 @@ Lightning relies on having the most up-to-date state in order to recover your fu
 
 In order to protect against this Mutiny duplicates it lightning state to an encrypted cloud storage called [VSS](https://github.com/MutinyWallet/vss-rs). Your lightning state is encrypted to your seed so if you have your seed phrase, you should be able to recover your lightning funds. However, this is not 100% reliable and is not recommended to rely on, you should try your best to not lose your local state.
 
+## Transferring
+
+If you are looking to transfer from one device to another, you can follow our guide here: https://blog.mutinywallet.com/migrate-mutiny-wallet-to-the-native-apps/
